@@ -1,4 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://packaging-fit-planner.github.io/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://packaging-fit-planner.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://packaging-fit-planner.github.io/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://packaging-fit-planner.github.io/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://packaging-fit-planner.github.io/fr/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://packaging-fit-planner.github.io/es/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://packaging-fit-planner.github.io/tr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://packaging-fit-planner.github.io/" />
+  </url>
+  <url>
+    <loc>https://packaging-fit-planner.github.io/guide/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://packaging-fit-planner.github.io/guide/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://packaging-fit-planner.github.io/de/guide/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://packaging-fit-planner.github.io/fr/guide/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://packaging-fit-planner.github.io/es/guide/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://packaging-fit-planner.github.io/tr/guide/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://packaging-fit-planner.github.io/guide/" />
+  </url>
+  <url>
+    <loc>https://packaging-fit-planner.github.io/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://packaging-fit-planner.github.io/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://packaging-fit-planner.github.io/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://packaging-fit-planner.github.io/fr/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://packaging-fit-planner.github.io/es/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://packaging-fit-planner.github.io/tr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://packaging-fit-planner.github.io/" />
+  </url>
+  <url>
+    <loc>https://packaging-fit-planner.github.io/de/guide/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://packaging-fit-planner.github.io/guide/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://packaging-fit-planner.github.io/de/guide/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://packaging-fit-planner.github.io/fr/guide/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://packaging-fit-planner.github.io/es/guide/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://packaging-fit-planner.github.io/tr/guide/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://packaging-fit-planner.github.io/guide/" />
+  </url>
+  <url>
+    <loc>https://packaging-fit-planner.github.io/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://packaging-fit-planner.github.io/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://packaging-fit-planner.github.io/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://packaging-fit-planner.github.io/fr/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://packaging-fit-planner.github.io/es/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://packaging-fit-planner.github.io/tr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://packaging-fit-planner.github.io/" />
+  </url>
+  <url>
+    <loc>https://packaging-fit-planner.github.io/fr/guide/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://packaging-fit-planner.github.io/guide/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://packaging-fit-planner.github.io/de/guide/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://packaging-fit-planner.github.io/fr/guide/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://packaging-fit-planner.github.io/es/guide/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://packaging-fit-planner.github.io/tr/guide/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://packaging-fit-planner.github.io/guide/" />
+  </url>
+  <url>
+    <loc>https://packaging-fit-planner.github.io/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://packaging-fit-planner.github.io/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://packaging-fit-planner.github.io/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://packaging-fit-planner.github.io/fr/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://packaging-fit-planner.github.io/es/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://packaging-fit-planner.github.io/tr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://packaging-fit-planner.github.io/" />
+  </url>
+  <url>
+    <loc>https://packaging-fit-planner.github.io/es/guide/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://packaging-fit-planner.github.io/guide/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://packaging-fit-planner.github.io/de/guide/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://packaging-fit-planner.github.io/fr/guide/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://packaging-fit-planner.github.io/es/guide/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://packaging-fit-planner.github.io/tr/guide/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://packaging-fit-planner.github.io/guide/" />
+  </url>
+  <url>
+    <loc>https://packaging-fit-planner.github.io/tr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://packaging-fit-planner.github.io/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://packaging-fit-planner.github.io/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://packaging-fit-planner.github.io/fr/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://packaging-fit-planner.github.io/es/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://packaging-fit-planner.github.io/tr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://packaging-fit-planner.github.io/" />
+  </url>
+  <url>
+    <loc>https://packaging-fit-planner.github.io/tr/guide/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://packaging-fit-planner.github.io/guide/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://packaging-fit-planner.github.io/de/guide/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://packaging-fit-planner.github.io/fr/guide/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://packaging-fit-planner.github.io/es/guide/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://packaging-fit-planner.github.io/tr/guide/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://packaging-fit-planner.github.io/guide/" />
+  </url>
+  <url><loc>https://packaging-fit-planner.github.io/privacy/</loc></url>
 </urlset>
