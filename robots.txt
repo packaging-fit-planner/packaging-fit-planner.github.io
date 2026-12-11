@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://packaging-fit-planner.github.io/sitemap.xml
