@@ -90,5 +90,9 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://packaging-fit-planner.github.io/tr/guide/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://packaging-fit-planner.github.io/guide/" />
   </url>
+  <url><loc>https://packaging-fit-planner.github.io/about/</loc></url>
+  <url><loc>https://packaging-fit-planner.github.io/contact/</loc></url>
   <url><loc>https://packaging-fit-planner.github.io/privacy/</loc></url>
+  <url><loc>https://packaging-fit-planner.github.io/cookies/</loc></url>
+  <url><loc>https://packaging-fit-planner.github.io/terms/</loc></url>
 </urlset>
